@@ -4,8 +4,7 @@ Inhaltsverzeichnis
 
    Pflichtenheft, separat oder integriert
         Die Inhalte eines Pflichtenheftes sind hier beschrieben
-
-    Anforderungsanalyse
+Anforderungsanalyse
     Entwurfsalternativen und Entwurfsentscheidungen
 
     Dokumentation des geplanten Entwurfs
@@ -22,8 +21,8 @@ Inhaltsverzeichnis
         Entwickelter Projektplan inklusive einer Abschätzung des Aufwands
         Vorstellung der festgelegten Meilensteine
     Interne Organisation der Gruppe
-        Beschreibung und Aufteilung der gewählten Rollen
-        Beschreibung der Kommunikationswege
+        Arbeitsaufteilung
+        Kommunikationswege
         Beschreibung weiterer organisatorischer Festlegungen wie z.B. Anzahl und Art der Gruppentreffen
    
 Verwendete Technologien und Entwicklungswerkzeuge
@@ -35,7 +34,27 @@ Verwendete Technologien und Entwicklungswerkzeuge
 
 _________________________________________________________________________________________________________
 
-## Vorgehen und Arbeitsweise innerhalb des Softwareprojekt
+### Vorgehen und Arbeitsweise innerhalb des Softwareprojekt
 
+## Vorgehensmodell
+Das Softwareprojekt richtet sich nach dem agilen Vorgehensmodell "Scrum".
+
+## Interne Organisation in der Gruppe
+
+Arbeitsaufteilung
+
+Projektleiter der Planungsphase, Protokollant: Lan Nguyen Hoang
+* Der Projektleiter soll die internen Treffen und Betreuertreffen organisieren. Protokolle dienen zur formellen Zusammenfassungen der festgelegten Zusammenschlüsse in der Gruppe. 
+
+
+Scrum-Master: Annika Guttzeit
+* Der Scrum-Master organisiert den Scrum-Prozes und vermittelt zwischen dem Product Owner und dem Team. Er hat die Aktualität des Projektes (Product Backlog, Sprint Backlog) im Blick.
+
+
+*
+*
+*
+
+# Kommunikationswege
 
 
