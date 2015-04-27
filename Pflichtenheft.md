@@ -10,7 +10,7 @@ Inhaltsverzeichnis
         Annahmen und Abhängigkeiten
         Vorhandenes System (ggf.))
 
-    Vorgeschlagenes System(Scrum)
+    Vorgeschlagenes System
         Übersicht vorgeschlagenes System
         Funktionale Anforderungen   
         Nicht funktionale Anforderungen
