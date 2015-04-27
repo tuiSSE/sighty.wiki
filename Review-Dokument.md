@@ -32,3 +32,10 @@ Verwendete Technologien und Entwicklungswerkzeuge
 
     Akronyme und Abkürzungen, Glossar
     Referenzen
+
+_________________________________________________________________________________________________________
+
+## Vorgehen und Arbeitsweise innerhalb des Softwareprojekt
+
+
+
