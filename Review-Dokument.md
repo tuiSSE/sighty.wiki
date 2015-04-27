@@ -34,7 +34,7 @@ Verwendete Technologien und Entwicklungswerkzeuge
 
 _________________________________________________________________________________________________________
 
-### Vorgehen und Arbeitsweise innerhalb des Softwareprojekt
+# Vorgehen und Arbeitsweise innerhalb des Softwareprojekt
 
 ## Vorgehensmodell
 Das Softwareprojekt richtet sich nach dem agilen Vorgehensmodell "Scrum".
@@ -55,6 +55,9 @@ Scrum-Master: Annika Guttzeit
 *
 *
 
-# Kommunikationswege
+### Kommunikationswege
+Zur fließenden Kommunikation des Teams wurde eine Mailingliste erstellt und das Organisationstool "trello" benutzt. Quelltexte bzw. -codes werden auf github.com hochgeladen. Nicht-Quelltextdateien wie Dokumente werden über ownCloud, einer Software zum Speichern von Daten auf einer privaten Cloud, synchronisiert. 
+
+Für interne Treffen gibt es fixe Termine jeweils einmal in der Woche. Treffen mit dem Betreuer finden alle zwei Wochen statt. Vorgehen, Planung und Herangehensweise sollen besprochen bzw. Probleme mit dem Betreuer geklärt werden. 
 
 
