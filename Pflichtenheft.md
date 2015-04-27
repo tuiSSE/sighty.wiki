@@ -6,9 +6,9 @@ Inhaltsverzeichnis
     Übersicht
         Einsatzbereich, Zielgruppen
         Produkt-Umgebung, Produkt-Funktionen
-        Restriktionen
+        (Restriktionen
         Annahmen und Abhängigkeiten
-        Vorhandenes System (ggf.)
+        Vorhandenes System (ggf.))
     Vorgeschlagenes System
         Übersicht vorgeschlagenes System
         Funktionale Anforderungen
