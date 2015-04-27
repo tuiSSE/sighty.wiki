@@ -9,10 +9,10 @@ Inhaltsverzeichnis
         (Restriktionen
         Annahmen und Abhängigkeiten
         Vorhandenes System (ggf.))
-    Vorgeschlagenes System
+
+    Vorgeschlagenes System(Scrum)
         Übersicht vorgeschlagenes System
-        Funktionale Anforderungen
-        Benutzungsschnittstelle
+        Funktionale Anforderungen   
         Nicht funktionale Anforderungen
         Systembeschreibung
             Szenarien
