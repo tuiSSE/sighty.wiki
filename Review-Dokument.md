@@ -2,13 +2,13 @@ Review-Dokument
 
 Inhaltsverzeichnis
 
-   Pflichtenheft, separat oder integriert
-        Die Inhalte eines Pflichtenheftes sind hier beschrieben
+Pflichtenheft, separat oder integriert
+     Die Inhalte eines Pflichtenheftes sind hier beschrieben
 Anforderungsanalyse
-    Entwurfsalternativen und Entwurfsentscheidungen
+Entwurfsalternativen und Entwurfsentscheidungen
 
-    Dokumentation des geplanten Entwurfs
-        Systemzerlegung 
+Dokumentation des geplanten Entwurfs
+   Systemzerlegung 
             Pakete, Komponenten, Schnittstellen, evtl. Klassenstruktur
             Darstellung mit geeigneten Diagrammen
         Abbildung auf HW/SW-Komponenten
