@@ -16,11 +16,11 @@ Dokumentation des geplanten Entwurfs
         Management persistenter Daten
         evtl. verwendete Architekturmuster
 
-    Vorgehen innerhalb des Softwareprojektes
+Vorgehen innerhalb des Softwareprojektes
         Beschreibung des gewählten Vorgehensmodells inklusive projektspezifischer Anpassungen des Vorgehens
         Entwickelter Projektplan inklusive einer Abschätzung des Aufwands
         Vorstellung der festgelegten Meilensteine
-    Interne Organisation der Gruppe
+Interne Organisation der Gruppe
         Arbeitsaufteilung
         Kommunikationswege
         Beschreibung weiterer organisatorischer Festlegungen wie z.B. Anzahl und Art der Gruppentreffen
