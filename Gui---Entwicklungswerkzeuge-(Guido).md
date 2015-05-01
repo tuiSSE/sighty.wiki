@@ -125,3 +125,11 @@ Bietet die Möglichkeit als Bugtracker und Diskussionsforum
 ##OwnCloud
 
 zur Synchronisation von Quellcode unabhängiger Dateien
+
+##Instant Messenger
+
+Zur kurzen und schnellen Rücksprachen werden Instant Messenger persönlicher Präferenzen genutzt
+
+##Email
+
+Emails werden für die Kommunikation in der Gruppe und mit dem Auftraggeber genutzt. Die Kommunikation in der Gruppe erfolgt über eine dafür angelegte Mailingliste
